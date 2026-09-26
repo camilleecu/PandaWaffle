@@ -1,4 +1,6 @@
 # PandaWaffle
+
+ Please refer to Waffles Search CV.pdf to understand this project.
  
 Order of running files:
 
